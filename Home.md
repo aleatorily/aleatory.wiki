@@ -25,4 +25,4 @@ Other backend PRNGs are considered, especially [Well](http://www.iro.umontreal.c
 
 A generator takes a description of a class of objects, together with some parameters (e.g. a fixed or fuzzier notion of a size), and uses a random source to generate instances of this class. An alternative is a systematic enumeration of objects of a given class, according to an *enumeration strategy*.
 
-cf. the generator design doc.
+cf. the [generator design doc](https://github.com/aleatorily/aleatory/wiki/Generator-design)
